@@ -1,0 +1,4 @@
+precision=6
+angle_mode=DEG
+color_enabled=1
+number_format=standard
